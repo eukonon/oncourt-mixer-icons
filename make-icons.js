@@ -11,8 +11,8 @@ const dist = (x, y, cx, cy) => Math.hypot(x - cx, y - cy);
 
 const C = SIZE / 2;                           // centre
 const CORNER = 104;                           // corner radius of the rounded square
-const BALL = 118;                             // ball radius
-const LINE = 7;                               // court line width
+const BALL = 170;                             // ball radius
+const LINE = 18;                              // court line width
 const WHITE = hex('#f4f8f2');
 
 // distance from a point to a line segment
