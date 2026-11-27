@@ -65,7 +65,7 @@ const HOLES = [[-0.42, -0.38], [0.12, -0.62], [0.56, -0.2], [-0.68, 0.08], [-0.1
 
 function pickleball(x, y) {
   if (!inside(x, y)) return [0, 0, 0, 0];
-  const bg = hex('#265c96'), ball = hex('#d6f04f'), hole = hex('#2a5b9b');
+  const bg = hex('#1d4f91'), ball = hex('#ff9a3c'), hole = hex('#1d4f91');
   if (dist(x, y, C, C) <= BALL) {
     const inHole = HOLES.some(([hx, hy]) => dist(x, y, C + hx * BALL, C + hy * BALL) < 0.115 * BALL);
     return [...(inHole ? hole : ball), 1];
